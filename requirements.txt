@@ -1,0 +1,4 @@
+typer[all]>=0.12
+rich>=13.7
+psutil>=5.9
+pywin32>=306; sys_platform == "win32"
